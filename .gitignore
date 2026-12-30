@@ -1,0 +1,52 @@
+cat > .gitignore <<'EOF'
+# Build outputs
+build/
+*.o
+*.elf
+*.bin
+*.out
+*.vvp
+
+# Simulation waveforms
+*.vcd
+*.fsdb
+*.vpd
+*.fst
+*.wlf
+
+# Synopsys VCS
+simv
+simv.daidir/
+csrc/
+ucli.key
+DVEfiles/
+
+# Verdi
+verdiLog/
+novas.conf
+novas.rc
+
+# Temporary files
+*.log
+*.tmp
+*.swp
+*.bak
+*~
+
+# Python
+__pycache__/
+*.pyc
+
+# IDE
+.vscode/
+.idea/
+
+# Local credentials
+.env
+*.pem
+*.key
+
+# OS
+.DS_Store
+Thumbs.db
+EOF

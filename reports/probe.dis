@@ -1,0 +1,6 @@
+Target: riscv32-unknown-elf, generic-rv32, ELF32, flags=0
+<write_txdata>:
+0000  40000537  lui a0, 262144
+0004  09f00593  li a1, 159
+0008  20b52423  sw a1, 520(a0)
+000c  00008067  ret

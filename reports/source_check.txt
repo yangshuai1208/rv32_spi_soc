@@ -1,0 +1,5 @@
+third_party/picorv32/COPYING: OK
+third_party/picorv32/README.md: OK
+third_party/picorv32/picorv32.v: OK
+62:module picorv32 #(
+Source check only. No RTL simulation.

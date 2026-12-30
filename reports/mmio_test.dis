@@ -1,0 +1,11 @@
+
+build/mmio_test.o:     file format elf32-littleriscv
+
+
+Disassembly of section .text:
+
+00000000 <spi_wirte_test>:
+   0:	400007b7          	lui	a5,0x40000
+   4:	09f00713          	li	a4,159
+   8:	20e7a423          	sw	a4,520(a5) # 40000208 <spi_wirte_test+0x40000208>
+   c:	00008067          	ret
